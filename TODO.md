@@ -3,11 +3,11 @@
 * rand, srand
   * time
 * [v] typedef void Hoge; を可能にする
-* __attribute__((...)) を無視する
-  * __asm__
-  * __restrict
-  * __extention__
-  * _Bool
+* `__attribute__((...))` を無視する
+  * `__asm__`
+  * `__restrict`
+  * `__extention__`
+  * `_Bool`
 
 * 関数への浮動小数点数の引数は８個までレジスタ渡しで、可変長引数の場合には%raxに個数を渡す、とのこと。
 
@@ -21,7 +21,7 @@
 
 ### wcc
 
-* 最適化: if~br~end を br_if にできる？
+* 最適化: `if~br~end` を `br_if` にできる？
 * 関数からの戻り値をローカル変数に入れずに済ませられるか？
   * 関数のエピローグに飛ぶためのBLOCKの型を戻り値の型にすればできる？
   * 戻り値ありの関数でちゃんとreturnが呼ばれているかチェックする必要があるかも
