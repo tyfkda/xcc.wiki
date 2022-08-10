@@ -29,4 +29,14 @@ aarch64 memo
   | `X30` | Procedure link register (`LR`) |
   | `X31` | Stack pointer (`SP`) |
 
+### Appple M1
+
+Variaic function parameters: 常にスタック経由で渡される。
+
+> [Addressing Architectural Differences in Your macOS Code \| Apple Developer Documentation](https://developer.apple.com/documentation/apple-silicon/addressing-architectural-differences-in-your-macos-code)
+> 
+> #### Don’t Redeclare a Function to Have Variable Parameters
+> ...
+> On arm64, the compiler always places variadic parameters on the stack, regardless of whether registers are available.
+
 //
