@@ -11,7 +11,7 @@ aarch64 memo
 ## Registers
 
   * `X0`~`X30`
-  * `X31` = `SP` or `ZR`(Zero register)
+  * `X31` = `SP` or `XZR`(Zero register)
   * `X30` = Procedure link register (Return address)
   * `X29` = Frame Pointer
 
