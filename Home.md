@@ -71,4 +71,12 @@ fetch: movl (%rax), %eax  ;; Load argument
 
   * [macOS で動かす C コンパイラを C で作った - kawasin73のブログ](https://kawasin73.hatenablog.com/entry/2019/01/05/183917)
 
+
+### Library functions, algorithm
+
+#### float => string
+
+  * [ulfjack/ryu: Converts floating point numbers to decimal strings](https://github.com/ulfjack/ryu)
+  * [浮動小数点数の文字列化（基数変換） \| 雑記帳](https://blog.miz-ar.info/2022/04/float-to-string/#more-5336)
+
 //
