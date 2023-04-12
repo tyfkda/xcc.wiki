@@ -15,6 +15,7 @@
   * [Static Single Assignment Book [pdf] \| Hacker News](https://news.ycombinator.com/item?id=9376184)
   * [静的単一代入形式を用いた最適化(導入編)](https://www.jstage.jst.go.jp/article/jssst/25/1/25_1_1_19/_article/-char/ja/)、[(発展編)](https://www.jstage.jst.go.jp/article/jssst/25/1/25_1_1_30/_article/-char/ja/)
   * [静的単一代入形式からの逆変換アルゴリズムの比較と評価](https://ci.nii.ac.jp/naid/110002769909), pdf
+  * [mem2regを解説してみる - Qiita](https://qiita.com/uint256_t/items/4bc1c1437470c950bd3f)
 
 #### Register allocation
 
