@@ -7,6 +7,7 @@
 
   * [Compiler Explorer](https://godbolt.org/)
   * [opv86](https://hikalium.github.io/opv86/)
+  * [第 7 章 オブジェクトファイル形式 (リンカーとライブラリ)](https://docs.oracle.com/cd/E19683-01/817-4912/6mkdg542u/index.html)
 
 ### Optimization
 #### SSA
