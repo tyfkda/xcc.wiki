@@ -29,6 +29,15 @@ aarch64 memo
   | `X30` | Procedure link register (`LR`) |
   | `X31` | Stack pointer (`SP`) |
 
+### 構造体引数
+
+  * 構造体が格納されているアドレスをレジスタで渡してるっぽい
+
+### 構造体戻り値
+
+  * `x8`に格納先アドレスを渡してるっぽい
+
+
 ### Appple M1
 
 Variaic function parameters: 常にスタック経由で渡される。
