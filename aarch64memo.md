@@ -8,6 +8,15 @@ aarch64 memo
 
   * [Arm64(ARMv8) Assembly Programming (00)](https://www.mztn.org/dragon/arm6400idx.html#toc)
 
+
+### Mnemonic
+
+  * `mov dst, src` : dst <- src
+  * `ldr dst, src` : dst <- src
+  * `str src, dst` : src -> dst
+  * `add dst, opr1, opr2` : dst <- opr1 + opr2
+
+
 ## Registers
 
   * `X0`~`X30`
