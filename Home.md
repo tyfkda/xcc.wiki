@@ -3,14 +3,6 @@
   * [N1570 April 12, 2011 ISO/IEC 9899:201x](http://port70.net/~nsz/c/c11/n1570.html)
 
 
-### Mnemonic
-
-  * `mov dst, src` : dst <- src
-  * `ldr dst, src` : dst <- src
-  * `str src, dst` : src -> dst
-  * `add dst, opr1, opr2` : dst <- opr1 + opr2
-
-
 ### Misc
 
   * [Compiler Explorer](https://godbolt.org/)
