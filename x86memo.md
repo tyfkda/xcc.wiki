@@ -54,6 +54,10 @@ Signed: `idiv`, Unsigned: `div`
   * 32bit: `idiv %ecx` => `%edx:%eax` / `%ecx`  =>  Quotient: `%eax`, Remainder: `%edx`
   * 64bit: `idiv %rcx` => `%rdx:%rax` / `%rcx`  =>  Quotient: `%rax`, Remainder: `%rdx`
 
+### SSE2
+
+  * `pxor %xmm0, %xmm0`: zero clear.
+
 
 ## Addressing mode
 
