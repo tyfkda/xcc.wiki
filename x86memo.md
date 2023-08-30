@@ -47,16 +47,29 @@ x86-64 memo
 | CLTD | Convert Long To Double  | %eax -> %edx:%eax |
 | CQTO | Convert Quad to Octuple | %rax -> %rdx:%rax |
 
-### DIV, MOD
-
-Signed: `idiv`, Unsigned: `div`
-
-  * 32bit: `idiv %ecx` => `%edx:%eax` / `%ecx`  =>  Quotient: `%eax`, Remainder: `%edx`
-  * 64bit: `idiv %rcx` => `%rdx:%rax` / `%rcx`  =>  Quotient: `%rax`, Remainder: `%rdx`
-
 ### SSE2
 
   * `pxor %xmm0, %xmm0`: zero clear.
+
+### Specific register instructions
+
+#### DIV, MOD
+
+`%eax` and `%edx` are used.
+
+  * 32bit: `idiv %exx` => `%edx:%eax` / `%exx`  =>  Quotient: `%eax`, Remainder: `%edx`
+  * 64bit: `idiv %rxx` => `%rdx:%rax` / `%rxx`  =>  Quotient: `%rax`, Remainder: `%rdx`
+
+Signed: `idiv`, Unsigned: `div`
+
+#### Shift
+
+`%cl` is used.
+
+  * Left: `shl`
+  * Right:
+    * Signed: `sar`
+    * Unsigned: `shr`
 
 
 ## Addressing mode
