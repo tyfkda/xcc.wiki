@@ -38,6 +38,10 @@ aarch64 memo
   | `X30` | Procedure link register (`LR`) |
   | `X31` | Stack pointer (`SP`) |
 
+
+[Arm64 Assembly Language](https://nw.tsuda.ac.jp/lec/arm64/mac_m1/)
+> X16, X17 はそれぞれ IP0 (1st intro-procedure-call scrach register), IP1 と呼ばれていて、 リンカによって使用されることがある。 すなわち、サブルーチンコールやbranch命令の前後で値がダイナミックリンカによって値が変更される場合がある。 それ以外の場合はtemporal registerとして使っても構わない。(Arm64のbranch 命令は前後1MByteの範囲しか直接飛べない)
+
 ### 構造体引数
 
   * 構造体が格納されているアドレスをレジスタで渡してるっぽい
