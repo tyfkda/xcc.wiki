@@ -71,6 +71,15 @@ Signed: `idiv`, Unsigned: `div`
     * Signed: `sar`
     * Unsigned: `shr`
 
+### endbr64
+
+  * [[What does the endbr64 instruction actually do?](https://stackoverflow.com/questions/56905811/what-does-the-endbr64-instruction-actually-do)](https://stackoverflow.com/questions/56905811/what-does-the-endbr64-instruction-actually-do)
+
+```s
+31-0000000000001040 <_start>:
+32:    1040:    f3 0f 1e fa             endbr64 
+33-    1044:    31 ed                   xor    ebp,ebp
+```
 
 ## Addressing mode
 
