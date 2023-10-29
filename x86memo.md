@@ -73,7 +73,7 @@ Signed: `idiv`, Unsigned: `div`
 
 ### endbr64
 
-  * [[What does the endbr64 instruction actually do?](https://stackoverflow.com/questions/56905811/what-does-the-endbr64-instruction-actually-do)](https://stackoverflow.com/questions/56905811/what-does-the-endbr64-instruction-actually-do)
+  * [assembly - What does the endbr64 instruction actually do? - Stack Overflow](https://stackoverflow.com/questions/56905811/what-does-the-endbr64-instruction-actually-do)
 
 ```s
 31-0000000000001040 <_start>:
