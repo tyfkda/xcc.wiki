@@ -1,0 +1,22 @@
+riscv64 memo
+============
+
+### Registers
+
+  | Regs. | Rename. | Purpose |
+  |------|--------|---------------------|
+  | `x0` | `zero` | Function parameters |
+  | `x1` | `ra`   | Return Address |
+  | `x2` | `sp`   | Stack Pointer |
+  | `x3` | `gp`   | Global Pointer |
+  | `x4` | `tp`   | Thread Pointer |
+  | `x5` | `t0`   | Work, Link Register |
+  | `x6`~`x7` | `t1`~`t2` | Work Register |
+  | `x8` | `s0/fp` | Permanent, Frame Pointer |
+  | `x9` | `s1` | Permanent Register |
+  | `x10`~`x17` | `a0`~`a7` | Function Parameter Register |
+  | `x18`~`x27` | `s2`~`s11` | Permanent Register |
+  | `x28`~`x31` | `t3`~`t6` | Work Register |
+
+
+//
