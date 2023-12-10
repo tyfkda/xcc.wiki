@@ -19,4 +19,9 @@ riscv64 memo
   | `x28`~`x31` | `t3`~`t6` | Work Register |
 
 
+### Instructions
+
+  * `li`: load immediate (~6bit)
+  * `ret`
+
 //
