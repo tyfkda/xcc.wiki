@@ -37,4 +37,9 @@ riscv64 memo
   | `bltu`      | `<` (unsigned) |
   | `bgeu`      | `>=` (unsigned) |
 
+
+### Calling Convention
+
+  * Chapter 18. Calling Convention: <https://riscv.org/wp-content/uploads/2015/01/riscv-calling.pdf>
+
 //
