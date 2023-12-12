@@ -24,4 +24,17 @@ riscv64 memo
   * `li`: load immediate (~6bit)
   * `ret`
 
+#### Conditional Jump
+
+  * `Bxx`
+
+  | Opcode      | Condition |
+  |-------------|-----------|
+  | `beq`       | `==`      |
+  | `bne`       | `!=`      |
+  | `blt`       | `<`       |
+  | `bge`       | `>=`      |
+  | `bltu`      | `<` (unsigned) |
+  | `bgeu`      | `>=` (unsigned) |
+
 //
