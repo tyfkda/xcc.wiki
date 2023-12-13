@@ -37,6 +37,43 @@ riscv64 memo
   | `bltu`      | `<` (unsigned) |
   | `bgeu`      | `>=` (unsigned) |
 
+#### Pseudo Instructions
+
+[bitwise operators - How do I write NOT Operation for the Risc-V (Assembly Language)? - Stack Overflow](https://stackoverflow.com/a/65008687)
+
+  |Pseudo Instruction   | Expansion                      | Function |
+  |---------------------|--------------------------------|--------------------------|
+  |nop                  | addi x0, x0, 0                 | No operation |
+  |li rd, immediate     | Myriad sequences               | Load immediate |
+  |mv rd, rs            | addi rd, rs, 0                 | Copy register |
+  |not rd, rs           | xori rd, rs, -1                | One’s complement |
+  |neg rd, rs           | sub rd, x0, rs                 | Two’s complement |
+  |negw rd, rs          | subw rd, x0, rs                | Two’s complement word |
+  |sext.w rd, rs        | addiw rd, rs, 0                | Sign extend word |
+  |seqz rd, rs          | sltiu rd, rs, 1                | Set if = zero |
+  |snez rd, rs          | sltu rd, x0, rs                | Set if ̸= zero |
+  |sltz rd, rs          | slt rd, rs, x0                 | Set if < zero |
+  |sgtz rd, rs          | slt rd, x0, rs                 | Set if > zero |
+  |beqz rs, offset      | beq rs, x0, offset             | Branch if = zero |
+  |bnez rs, offset      | bne rs, x0, offset             | Branch if ̸= zero |
+  |blez rs, offset      | bge x0, rs, offset             | Branch if ≤ zero |
+  |bgez rs, offset      | bge rs, x0, offset             | Branch if ≥ zero |
+  |bltz rs, offset      | blt rs, x0, offset             | Branch if < zero |
+  |bgtz rs, offset      | blt x0, rs, offset             | Branch if > zero |
+  |bgt rs, rt, offset   | blt rt, rs, offset             | Branch if > |
+  |ble rs, rt, offset   | bge rt, rs, offset             | Branch if ≤ |
+  |bgtu rs, rt, offset  | bltu rt, rs, offset            | Branch if >, unsigned |
+  |bleu rs, rt, offset  | bgeu rt, rs, offset            | Branch if ≤, unsigned |
+  |j offset             | jal x0, offset                 | Jump |
+  |jal offset           | jal x1, offset                 | Jump and link |
+  |jr rs                | jalr x0, 0(rs)                 | Jump register |
+  |jalr rs              | jalr x1, 0(rs)                 | Jump and link register |
+  |ret                  | jalr x0, 0(x1)                 | Return from subroutine |
+  |call aa              | auipc x1, aa［31 : 12］ + aa［11］ | Call far-away subroutine |
+  |                     | jalr x1, aa［11:0］(x1)          | (two instructions) |
+  |tail aa              | auipc x6, aa［31 : 12］ + aa［11］ | Tail call far-away subroutine |
+  |                     | jalr x0, aa［11:0］(x6)          | (also two instructions) |
+
 
 ### Calling Convention
 
