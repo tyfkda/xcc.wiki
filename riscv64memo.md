@@ -21,6 +21,8 @@ riscv64 memo
 
 ### Instructions
 
+[RISC-V Instruction Set Specifications](https://msyksphinz-self.github.io/riscv-isadoc/html/index.html)
+
   * `li`: load immediate (~6bit)
   * `ret`
 
