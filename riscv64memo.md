@@ -42,4 +42,10 @@ riscv64 memo
 
   * Chapter 18. Calling Convention: <https://riscv.org/wp-content/uploads/2015/01/riscv-calling.pdf>
 
+
+### Misc
+
+  * RISC-V Sign Extension
+Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExtensionOptimizations.pdf>
+
 //
