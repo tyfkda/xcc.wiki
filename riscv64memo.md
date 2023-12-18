@@ -92,4 +92,9 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
 
   * 任意超引数の関数の場合、浮動小数点数レジスタではなく汎用レジスタで渡すっぽい？
 
+#### va_list
+
+  * `sizesof(va_list)` = `8`
+  * `va_list`自体は単なるポインタ？で実体はスタックフレーム上に別に保持している？
+
 //
