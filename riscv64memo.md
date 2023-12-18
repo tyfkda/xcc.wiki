@@ -87,4 +87,9 @@ riscv64 memo
   * RISC-V Sign Extension
 Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExtensionOptimizations.pdf>
 
+
+#### 浮動小数点数
+
+  * 任意超引数の関数の場合、浮動小数点数レジスタではなく汎用レジスタで渡すっぽい？
+
 //
