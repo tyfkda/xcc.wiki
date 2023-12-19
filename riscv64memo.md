@@ -39,6 +39,9 @@ riscv64 memo
   | `bltu`      | `<` (unsigned) |
   | `bgeu`      | `>=` (unsigned) |
 
+  * FP registers: Use `feq.d` to get condition to GP register, and `bne`
+
+
 #### Pseudo Instructions
 
 [bitwise operators - How do I write NOT Operation for the Risc-V (Assembly Language)? - Stack Overflow](https://stackoverflow.com/a/65008687)
