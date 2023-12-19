@@ -99,5 +99,6 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
 
   * `sizesof(va_list)` = `8`
   * `va_list`自体は単なるポインタ？で実体はスタックフレーム上に別に保持している？
+  * スタック引数も扱えるようにするため、レジスタ引数の待避をスタックフレームの底に配置する必要がある。
 
 //
