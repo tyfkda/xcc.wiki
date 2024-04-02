@@ -1,4 +1,5 @@
   * Global Offset Table
+  * PLT: Procedure Linkage Table
 
 ### 調査すること
 
