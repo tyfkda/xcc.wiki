@@ -15,5 +15,6 @@
   * [All about Global Offset Table \| MaskRay](https://maskray.me/blog/2021-08-29-all-about-global-offset-table)
   * [macOS で動かす C コンパイラを C で作った - kawasin73のブログ](https://kawasin73.hatenablog.com/entry/2019/01/05/183917)
   * [PIC,PIE,shellcode,ASLR](https://tanakamura.github.io/pllp/docs/pic_pie.html)
+  * [PLTとGOTってなんだっけ · Keichi Takahashi](https://keichi.dev/post/plt-and-got/)
 
 //
