@@ -17,5 +17,6 @@
   * [macOS で動かす C コンパイラを C で作った - kawasin73のブログ](https://kawasin73.hatenablog.com/entry/2019/01/05/183917)
   * [PIC,PIE,shellcode,ASLR](https://tanakamura.github.io/pllp/docs/pic_pie.html)
   * [PLTとGOTってなんだっけ · Keichi Takahashi](https://keichi.dev/post/plt-and-got/)
+  * [gdb で GOT の動作を追う](https://blog.y011d4.com/20201115-gdb-plt-got)
 
 //
