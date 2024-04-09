@@ -101,4 +101,18 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
   * `va_list`自体は単なるポインタ？で実体はスタックフレーム上に別に保持している？
   * スタック引数も扱えるようにするため、レジスタ引数の待避をスタックフレームの底に配置する必要がある。
 
+
+## 命令形式
+
+|形式|bit31-25|24-20|19-15|14-12|11-7|6-0|
+|----|----|----|----|----|----|----|
+| R形式 | funct7 | rs2 | rs1 | funct3 | rd | Opcode(7) |
+| I形式 |>| imm[11:0] | rs1 | funct3 | rd | Opcode(7) |
+| S形式 | imm[11:5] | rs2 | rs1 | funct3 | imm[4:0] | Opcode(7) |
+| B形式 | imm[12],[10:5] | rs2 | rs1 | funct3 | imm[4:1],[11] | Opcode(7) |
+| U形式 |>|>|>| imm[31:12] | rd | Opcode(7) |
+| R形式 |>| imm[20],[10:1],[11] |>| imm[19:12] | rd | Opcode(7) |
+
+TODO: コンパクト形式
+
 //
