@@ -111,8 +111,13 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
 | S形式 | imm[11:5] | rs2 | rs1 | funct3 | imm[4:0] | Opcode(7) |
 | B形式 | imm[12],[10:5] | rs2 | rs1 | funct3 | imm[4:1],[11] | Opcode(7) |
 | U形式 |>|>|>| imm[31:12] | rd | Opcode(7) |
-| R形式 |>| imm[20],[10:1],[11] |>| imm[19:12] | rd | Opcode(7) |
+| J形式 |>|>|>| imm[20],[10:1],[11],[19:12] | rd | Opcode(7) |
 
-TODO: コンパクト形式
+TODO: コンパクト形式、それとのバイナリレベルでの判別法
+
+
+### 命令一覧
+
+  * [RISC-V Instruction Set Specifications — riscv-isa-pages  documentation](https://msyksphinz-self.github.io/riscv-isadoc/html/index.html)
 
 //
