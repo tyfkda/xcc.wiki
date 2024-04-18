@@ -23,7 +23,7 @@ riscv64 memo
 
 [RISC-V Instruction Set Specifications](https://msyksphinz-self.github.io/riscv-isadoc/html/index.html)
 
-  * `li`: load immediate (~6bit)
+  * `li`: load immediate (~32bit)
   * `ret`
 
 #### Conditional Jump
