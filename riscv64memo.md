@@ -113,7 +113,7 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
 | U形式 |>|>|>| imm[31:12] | rd | Opcode(7) |
 | J形式 |>|>|>| imm[20],[10:1],[11],[19:12] | rd | Opcode(7) |
 
-TODO: コンパクト形式、それとのバイナリレベルでの判別法
+TODO: 圧縮形式、それとのバイナリレベルでの判別法
 
 
 ### 命令一覧
