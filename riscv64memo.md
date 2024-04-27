@@ -81,6 +81,13 @@ riscv64 memo
 
   * 疑問：`call` は `auipc` で `ra`レジスタにPC相対を入れるが、呼び出し先のアドレス計算はどうなってるのか？
 
+More:
+
+  |Pseudo Instruction   | Expansion                      | Function |
+  |---------------------|--------------------------------|--------------------------|
+  |fmv.d rd, rs         | fsgnj.d rd, rs, rs             | Copy FP register |
+  |fneg.d rd, rs        | fsgnjn.d rd, rs, rs            | Negate FP register |
+
 
 ### Calling Convention
 
