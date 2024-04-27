@@ -79,6 +79,8 @@ riscv64 memo
   |tail aa              | auipc x6, aa［31 : 12］ + aa［11］ | Tail call far-away subroutine |
   |                     | jalr x0, aa［11:0］(x6)          | (also two instructions) |
 
+  * 疑問：`call` は `auipc` で `ra`レジスタにPC相対を入れるが、呼び出し先のアドレス計算はどうなってるのか？
+
 
 ### Calling Convention
 
