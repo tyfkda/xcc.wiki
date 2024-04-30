@@ -112,18 +112,23 @@ Optimizations: <https://llvm.org/devmtg/2022-11/slides/TechTalk21-RISC-VSignExte
   * スタック引数も扱えるようにするため、レジスタ引数の待避をスタックフレームの底に配置する必要がある。
 
 
-## 命令形式
+## Instruction format
 
-|形式|bit31-25|24-20|19-15|14-12|11-7|6-0|
+|format|bit31-25|24-20|19-15|14-12|11-7|6-0|
 |----|----|----|----|----|----|----|
-| R形式 | funct7 | rs2 | rs1 | funct3 | rd | Opcode(7) |
-| I形式 |>| imm[11:0] | rs1 | funct3 | rd | Opcode(7) |
-| S形式 | imm[11:5] | rs2 | rs1 | funct3 | imm[4:0] | Opcode(7) |
-| B形式 | imm[12],[10:5] | rs2 | rs1 | funct3 | imm[4:1],[11] | Opcode(7) |
-| U形式 |>|>|>| imm[31:12] | rd | Opcode(7) |
-| J形式 |>|>|>| imm[20],[10:1],[11],[19:12] | rd | Opcode(7) |
+| R-Type | funct7 | rs2 | rs1 | funct3 | rd | Opcode(7) |
+| I-Type |>| imm[11:0] | rs1 | funct3 | rd | Opcode(7) |
+| S-Type | imm[11:5] | rs2 | rs1 | funct3 | imm[4:0] | Opcode(7) |
+| B-Type | imm[12],[10:5] | rs2 | rs1 | funct3 | imm[4:1],[11] | Opcode(7) |
+| U-Type |>|>|>| imm[31:12] | rd | Opcode(7) |
+| J-Type |>|>|>| imm[20],[10:1],[11],[19:12] | rd | Opcode(7) |
 
 TODO: 圧縮形式、それとのバイナリレベルでの判別法
+
+
+### Relocation
+
+  * [All Aboard, Part 3: Linker Relaxation in the RISC-V Toolchain](https://www.sifive.com/blog/all-aboard-part-3-linker-relaxation-in-riscv-toolchain) `R_RISCV_RELAX`
 
 
 ### 命令一覧
