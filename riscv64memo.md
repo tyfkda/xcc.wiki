@@ -129,6 +129,7 @@ TODO: 圧縮形式、それとのバイナリレベルでの判別法
 ### Relocation
 
   * [All Aboard, Part 3: Linker Relaxation in the RISC-V Toolchain](https://www.sifive.com/blog/all-aboard-part-3-linker-relaxation-in-riscv-toolchain) `R_RISCV_RELAX`
+  * [RISC-V ELF Specification](https://github.com/riscv-non-isa/riscv-elf-psabi-doc/blob/master/riscv-elf.adoc)
 
 
 ### 命令一覧
