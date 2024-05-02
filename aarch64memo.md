@@ -33,11 +33,11 @@ aarch64 memo
   |----|----|
   | `X0`~`X7` | Function parameters |
   | `X9`~`X15` | Local variables:  (Caller save) |
+  | `X18` | _Platform Reserved_ |
   | `X19`~`X29` | Callee save |
   | `X29` | Frame pointer (`FP`) |
   | `X30` | Procedure link register (`LR`) |
   | `X31` | Stack pointer (`SP`) |
-  | `X18` | _Platform Reserved_ |
 
 
 [Arm64 Assembly Language](https://nw.tsuda.ac.jp/lec/arm64/mac_m1/)
