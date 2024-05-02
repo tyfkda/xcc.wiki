@@ -79,6 +79,7 @@ riscv64 memo
   |tail aa              | auipc x6, aa［31 : 12］ + aa［11］ | Tail call far-away subroutine |
   |                     | jalr x0, aa［11:0］(x6)          | (also two instructions) |
 
+  * `nop`: `00 00 00 13`
   * 疑問：`call` は `auipc` で `ra`レジスタにPC相対を入れるが、呼び出し先のアドレス計算はどうなってるのか？
     * リンク後は `jal ra, offset` に切り詰められている（オフセットが短い場合）。その場合にはPCを部分的に書き換えるようなことはないので、リターンアドレスも現在のPCを入れるだけなので問題はない。
 
