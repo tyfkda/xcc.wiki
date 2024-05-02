@@ -131,6 +131,7 @@ TODO: 圧縮形式、それとのバイナリレベルでの判別法
   * [All Aboard, Part 3: Linker Relaxation in the RISC-V Toolchain](https://www.sifive.com/blog/all-aboard-part-3-linker-relaxation-in-riscv-toolchain) `R_RISCV_RELAX`
   * [RISC-V ELF Specification](https://github.com/riscv-non-isa/riscv-elf-psabi-doc/blob/master/riscv-elf.adoc)
   * [Design of R_RISCV_PCREL_LO12](https://groups.google.com/a/groups.riscv.org/g/sw-dev/c/IqYjXvl4o4Q/m/X7hsZxGAAAAJ) どうして対応するHI20を指す形なのか、わからず
+    * LO12時点でのPCからの相対ではなく、HI20時点での相対を計算する必要があるから？
 
 
 ### 命令一覧
