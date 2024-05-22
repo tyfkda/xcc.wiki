@@ -5,8 +5,7 @@ aarch64 memo
   * [Releases · ARM-software/abi-aa](https://github.com/ARM-software/abi-aa/releases)
     * [abi-aa/aapcs64.rst at main · ARM-software/abi-aa](https://github.com/ARM-software/abi-aa/blob/main/aapcs64/aapcs64.rst)
   * [Writing ARM64 Code for Apple Platforms \| Apple Developer Documentation](https://developer.apple.com/documentation/xcode/writing-arm64-code-for-apple-platforms) Mac向け
-
-  * [Arm64(ARMv8) Assembly Programming (00)](https://www.mztn.org/dragon/arm6400idx.html#toc)
+  * 日本語：[Arm64(ARMv8) Assembly Programming (00)](https://www.mztn.org/dragon/arm6400idx.html#toc)
 
 
 ## Mnemonic
