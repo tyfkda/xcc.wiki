@@ -67,4 +67,10 @@ Variaic function parameters: 常にスタック経由で渡される。
 > ...
 > On arm64, the compiler always places variadic parameters on the stack, regardless of whether registers are available.
 
+
+### Linker
+
+  * pdf: [ELF for the ARM® 64-bit Architecture (AArch64)](https://static1.squarespace.com/static/59c4375b8a02c798d1cce06f/t/59d55a7bf5e2319471bb94a4/1507154557709/ELF+for+ARM64.pdf)
+  * aaelf64/aaelf64.rst: [ELF for the Arm® 64-bit Architecture (AArch64)](https://github.com/ARM-software/abi-aa/blob/main/aaelf64/aaelf64.rst)
+
 //
