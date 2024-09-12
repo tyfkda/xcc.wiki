@@ -139,4 +139,9 @@ TODO: 圧縮形式、それとのバイナリレベルでの判別法
 
   * [RISC-V Instruction Set Specifications — riscv-isa-pages  documentation](https://msyksphinz-self.github.io/riscv-isadoc/html/index.html)
 
+
+### システムコール表
+
+  * [riscv-pk/pk/syscall.h](https://github.com/westerndigitalcorporation/RISC-V-Linux/blob/13cb16d5e8e11ebca490cad50cc5abbd222839a1/riscv-pk/pk/syscall.h)
+
 //
