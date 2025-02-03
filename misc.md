@@ -14,6 +14,7 @@
 export CSMITH_PATH=$HOMEBREW_CELLAR/csmith/2.3.0/include/csmith-2.3.0
 ```
 
-  * `cc -I $CSMITH_PATH foo.c`
+  * `csmith > tmp.c`
+  * `cc -I $CSMITH_PATH tmp.c`
 
 //
