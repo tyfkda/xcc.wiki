@@ -5,6 +5,15 @@
 
 ### Tools
 
+#### CSmith
+
   * [csmith-project/csmith: Csmith, a random generator of C programs](https://github.com/csmith-project/csmith)
+
+```sh
+# Mac
+export CSMITH_PATH=$HOMEBREW_CELLAR/csmith/2.3.0/include/csmith-2.3.0
+```
+
+  * `cc -I $CSMITH_PATH foo.c`
 
 //
