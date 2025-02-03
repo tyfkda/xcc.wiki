@@ -5,7 +5,7 @@
 
 ### Tools
 
-#### CSmith
+#### Csmith
 
   * [csmith-project/csmith: Csmith, a random generator of C programs](https://github.com/csmith-project/csmith)
 
