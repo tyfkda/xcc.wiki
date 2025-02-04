@@ -58,7 +58,9 @@ aarch64 memo
 
 ### Appple M1
 
-Variaic function parameters: 常にスタック経由で渡される。
+#### Variaic function parameters
+
+常にスタック経由で渡される：
 
 > [Addressing Architectural Differences in Your macOS Code \| Apple Developer Documentation](https://developer.apple.com/documentation/apple-silicon/addressing-architectural-differences-in-your-macos-code)
 > 
@@ -66,6 +68,8 @@ Variaic function parameters: 常にスタック経由で渡される。
 > 
 > ...
 > On arm64, the compiler always places variadic parameters on the stack, regardless of whether registers are available.
+
+構造体：実体じゃなく、ポインタが積まれる？実体はまた別に置かれる？
 
 
 ### Linker
