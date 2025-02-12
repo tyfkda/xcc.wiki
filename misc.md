@@ -7,7 +7,9 @@
 
 #### Csmith
 
-  * [csmith-project/csmith: Csmith, a random generator of C programs](https://github.com/csmith-project/csmith)
+[csmith-project/csmith: Csmith, a random generator of C programs](https://github.com/csmith-project/csmith)
+
+  * Generate random C program. It can use to detect compiler bugs.
 
 ```sh
 # Mac
