@@ -11,10 +11,15 @@ aarch64 memo
 ## Mnemonic
 
   * `mov dst, src` : dst <- src
-  * `ldr dst, src` : dst <- src
-  * `str src, dst` : src -> dst
+  * `ldr dst, mem` : dst <- mem
+  * `str src, mem` : src -> mem
   * `add dst, opr1, opr2` : dst <- opr1 + opr2
 
+### Addressing
+
+  * Indirect: `[sp, #12]`
+  * Pre index: `[sp, #12]!`
+  * Post index: `[sp], #12`
 
 ## Registers
 
