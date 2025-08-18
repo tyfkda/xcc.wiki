@@ -32,6 +32,7 @@ aarch64 memo
   |----|----|
   | `X0`~`X7` | Function parameters |
   | `X9`~`X15` | Local variables:  (Caller save) |
+  | `X16`~`X17` | Intra-procedure-call scratch registers:  (Reserved) |
   | `X18` | _Platform Reserved_ |
   | `X19`~`X29` | Callee save |
   | `X29` | Frame pointer (`FP`) |
@@ -40,9 +41,10 @@ aarch64 memo
 
 
 [Arm64 Assembly Language](https://nw.tsuda.ac.jp/lec/arm64/mac_m1/)
-> X16, X17 はそれぞれ IP0 (1st intro-procedure-call scrach register), IP1 と呼ばれていて、 リンカによって使用されることがある。 すなわち、サブルーチンコールやbranch命令の前後で値がダイナミックリンカによって値が変更される場合がある。 それ以外の場合はtemporal registerとして使っても構わない。(Arm64のbranch 命令は前後1MByteの範囲しか直接飛べない)
+> X16, X17 はそれぞれ IP0 (1st ~~intro~~intra-procedure-call scrach register), IP1 と呼ばれていて、 リンカによって使用されることがある。 すなわち、サブルーチンコールやbranch命令の前後で値がダイナミックリンカによって値が変更される場合がある。 それ以外の場合はtemporal registerとして使っても構わない。(Arm64のbranch 命令は前後1MByteの範囲しか直接飛べない)
 
 `X18`: Platform Reserved, do not use!
+  * [Learn the architecture - A64 Instruction Set Architecture Guide](https://developer.arm.com/documentation/102374/0102/Procedure-Call-Standard)
   * [Writing ARM64 code for Apple platforms \| Apple Developer Documentation](https://developer.apple.com/documentation/xcode/writing-arm64-code-for-apple-platforms)
   * [assembly - Consequence of violating macOS's ARM64 calling convention - Stack Overflow](https://stackoverflow.com/a/71167406)
 
