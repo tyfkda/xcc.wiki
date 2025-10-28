@@ -97,12 +97,12 @@ Signed: `idiv`, Unsigned: `div`
 
 On register:
 
-  1. `rdi`
-  2. `rsi`
-  3. `rdx`
-  4. `rcx` (for syscall, `r10`)
-  5. `r8`
-  6. `r9`
+  0. `rdi`
+  1. `rsi`
+  2. `rdx`
+  3. `rcx` (for syscall, `r10`)
+  4. `r8`
+  5. `r9`
 
 ### Callee save
 
