@@ -109,3 +109,8 @@ On register:
   * `rbx`
   * `rbp`
   * `r12`~`r15`
+
+
+## Ref.
+
+  * [x86-64機械語入門](https://zenn.dev/mod_poppo/articles/x86-64-machine-code)
