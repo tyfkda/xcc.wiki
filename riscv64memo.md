@@ -93,7 +93,10 @@ More:
 
 ### Calling Convention
 
-  * Chapter 18. Calling Convention: <https://riscv.org/wp-content/uploads/2015/01/riscv-calling.pdf>
+  * Chapter 18. Calling Convention: <https://riscv.org/wp-content/uploads/2024/12/riscv-calling.pdf>
+    * FP parameter:
+> If argument i < 8 is a floating-point type, it is passed in floating-point register fa_i; otherwise, it is
+> passed in integer register a_i.
 
 
 ### ABI
